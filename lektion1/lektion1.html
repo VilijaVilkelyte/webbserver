@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SQL-övningar – Lektion 1: SELECT, FROM, WHERE, ORDER BY</title>
+<link rel="stylesheet" href="lektion1.css">
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-inner">
+    <h1>SQL-övningar: SELECT, FROM, WHERE &amp; ORDER BY</h1>
+    <a class="rules-link" href="#skrivregler" id="rulesLink">Skrivregler SQL</a>
+  </div>
+</header>
+
+<nav class="step-nav" aria-label="Uppgiftsnavigering">
+  <div class="step-nav-inner">
+    <button class="arrow" id="prevBtn" type="button" aria-label="Föregående uppgift">←</button>
+    <div class="progress">
+      <div class="progress-label"><span id="progressText">0 av 0 uppgifter klara</span></div>
+      <div class="bar" id="progressBar" role="img" aria-label="Uppgifternas status"></div>
+    </div>
+    <button class="arrow" id="nextBtn" type="button" aria-label="Nästa uppgift">→</button>
+  </div>
+</nav>
+
+<main class="layout">
+    <details class="rules" id="skrivregler" hidden>
+      <summary>Visa skrivregler</summary>
+        <ul>
+        <li><b>Regler för hur frågan skrivs:</b> alla SQL-ord (<code>SELECT</code>, <code>FROM</code>, <code>WHERE</code>, <code>ORDER BY</code>, <code>ASC</code>, <code>DESC</code>, <code>AND</code>, <code>OR</code>, <code>NOT</code>, <code>AS</code>, <code>BETWEEN</code>, <code>IS NULL</code> …) skrivs med <b>versaler</b>. <code>SELECT</code>, <code>FROM</code>, <code>WHERE</code> och <code>ORDER BY</code> står alltid <b>först på en egen rad</b>, utan mellanslag framför, och varje fråga avslutas med <b>semikolon</b> <code>;</code>. Annars godkänns inte svaret.</li>
+        <li>Text skrivs inom <b>enkla citattecken</b>: <code>'Göteborg'</code>. Siffror skrivs utan citattecken: <code>500</code>.</li>
+        <li>Dubbla citattecken används <b>bara för alias</b>: <code>AS "Pris i kronor"</code>.</li>
+        <li>Skriv kolumn- och tabellnamn <b>exakt</b> som i tabellen, med samma stora och små bokstäver. Texter är också skiftlägeskänsliga: <code>'Sport'</code> och <code>'sport'</code> räknas som olika.</li>
+        </ul>
+    </details>
+    <div id="exercises"></div>
+</main>
+
+<!-- Ladda övningsdata och SQL-motor före gränssnittet. -->
+<script src="lektion1-data.js"></script>
+<script src="sql-engine.js"></script>
+<script src="lektion1-ui.js"></script>
+</body>
+</html>
